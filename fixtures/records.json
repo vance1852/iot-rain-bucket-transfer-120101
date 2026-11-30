@@ -1,0 +1,202 @@
+{
+  "rating": {
+    "bucketMl": 12,
+    "weightErrorMl": 1,
+    "dryInSec": 8,
+    "trays": {
+      "C": 40,
+      "D": 32
+    },
+    "opticalRange": [
+      0.7,
+      1.5
+    ]
+  },
+  "clock": {
+    "windows": [
+      [
+        0,
+        60
+      ],
+      [
+        60,
+        120
+      ],
+      [
+        120,
+        180
+      ]
+    ],
+    "storm": [
+      0,
+      180
+    ]
+  },
+  "events": [
+    {
+      "device": "tray",
+      "kind": "seat",
+      "tick": 0,
+      "tray": "C"
+    },
+    {
+      "device": "bucket",
+      "kind": "bucketTop",
+      "tick": 57,
+      "ml": [
+        9,
+        11
+      ]
+    },
+    {
+      "device": "bucket",
+      "kind": "tipStart",
+      "tick": 59,
+      "number": 3
+    },
+    {
+      "device": "tray",
+      "kind": "requestSwap",
+      "tick": 59,
+      "from": "C",
+      "to": "D"
+    },
+    {
+      "device": "opt",
+      "kind": "drops",
+      "span": [
+        0,
+        60
+      ],
+      "value": 91
+    },
+    {
+      "device": "tray",
+      "kind": "seat",
+      "tick": 62,
+      "tray": "D"
+    },
+    {
+      "device": "bucket",
+      "kind": "tipEnd",
+      "tick": 63,
+      "number": 3
+    },
+    {
+      "device": "tray",
+      "kind": "weight",
+      "tick": 61,
+      "tray": "C",
+      "ml": 33
+    },
+    {
+      "device": "tray",
+      "kind": "empty",
+      "tick": 73,
+      "tray": "C"
+    },
+    {
+      "device": "opt",
+      "kind": "drops",
+      "span": [
+        60,
+        120
+      ],
+      "value": 130
+    },
+    {
+      "device": "bucket",
+      "kind": "bucketTop",
+      "tick": 119,
+      "ml": [
+        3,
+        5
+      ]
+    },
+    {
+      "device": "tray",
+      "kind": "weight",
+      "tick": 123,
+      "tray": "D",
+      "ml": 24
+    },
+    {
+      "device": "tray",
+      "kind": "empty",
+      "tick": 0,
+      "tray": "C"
+    },
+    {
+      "device": "tray",
+      "kind": "empty",
+      "tick": 0,
+      "tray": "D"
+    },
+    {
+      "device": "bucket",
+      "kind": "tipStart",
+      "tick": 24,
+      "number": 1
+    },
+    {
+      "device": "bucket",
+      "kind": "tipEnd",
+      "tick": 26,
+      "number": 1
+    },
+    {
+      "device": "bucket",
+      "kind": "tipStart",
+      "tick": 47,
+      "number": 2
+    },
+    {
+      "device": "bucket",
+      "kind": "tipEnd",
+      "tick": 49,
+      "number": 2
+    },
+    {
+      "device": "bucket",
+      "kind": "tipStart",
+      "tick": 88,
+      "number": 4
+    },
+    {
+      "device": "bucket",
+      "kind": "tipEnd",
+      "tick": 90,
+      "number": 4
+    },
+    {
+      "device": "bucket",
+      "kind": "tipStart",
+      "tick": 105,
+      "number": 5
+    },
+    {
+      "device": "bucket",
+      "kind": "tipEnd",
+      "tick": 108,
+      "number": 5
+    },
+    {
+      "device": "bucket",
+      "kind": "bucketTop",
+      "tick": 179,
+      "ml": [
+        6,
+        9
+      ]
+    },
+    {
+      "device": "opt",
+      "kind": "drops",
+      "span": [
+        120,
+        180
+      ],
+      "value": 42
+    }
+  ]
+}
