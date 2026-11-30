@@ -4,9 +4,10 @@
     "weightErrorMl": 1,
     "dryInSec": 8,
     "trays": {
-      "C": 40,
+      "C": 52,
       "D": 32
     },
+    "maxInflowMlPerSecond": 2,
     "opticalRange": [
       0.7,
       1.5

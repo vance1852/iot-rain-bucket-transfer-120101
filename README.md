@@ -4,7 +4,7 @@ fixtures/program.txt 保存现场规程或设备约定。fixtures/records.json �
 
 ## 交换约定
 
-ml 为毫升，tick 为秒。tipStart / tipEnd 定义翻转死区，bucketTop 读范围。weight 带 tray 与测量误差，empty 与 seat 有各自触点，转移命令不改变接水归属。rating 给出量具误差、配重时限和托盘容量。
+ml 为毫升，tick 为秒。tipStart / tipEnd 定义翻转死区，bucketTop 读范围。weight 带 tray 与测量误差，empty 与 seat 有各自触点，转移命令不改变接水归属。rating 给出量具误差、配重时限、进水上界和托盘容量。短稳时的重量包括已承接的全部水。
 
 ## 读取资料
 
